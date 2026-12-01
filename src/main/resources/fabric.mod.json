@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "better-sodium",
+  "version": "${version}",
+  "name": "Better Sodium",
+  "description": "Independent, low-end-first rendering performance mod. Foundation build: hardware detection, Low-End Mode profile, config and a red Sodium-style options screen and explosion-particle hiding. Rendering optimizations are not implemented yet.",
+  "authors": ["Better Sodium contributors"],
+  "environment": "client",
+  "mixins": ["better-sodium.mixins.json", "better-sodium.bench.mixins.json"],
+  "entrypoints": {
+    "client": ["dev.bettersodium.client.BetterSodiumClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.bettersodium.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftBenchMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
